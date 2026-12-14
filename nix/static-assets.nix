@@ -24,7 +24,7 @@ buildNpmPackage {
   };
 
   # Update with: nix run nixpkgs#prefetch-npm-deps -- package-lock.json
-  npmDepsHash = "sha256-4REsUE+UXnyctqAf41hJPRkppTqiSANW7T++8V0CDy0=";
+  npmDepsHash = "sha256-fDsNCu4wF6TBZGA01OaTaQGhxOOXz5fSBs7uQ28F6Vc=";
 
   # "npm run build" is webpack --mode production.
   npmBuildScript = "build";
